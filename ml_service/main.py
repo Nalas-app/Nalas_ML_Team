@@ -182,6 +182,7 @@ def get_api_key(api_key: str = Security(api_key_header)):
 
 
 @app.get("/")
+@app.get("/ml")
 def root():
     """Root greeting."""
     is_up = predictor is not None and predictor._initialized
@@ -189,7 +190,8 @@ def root():
         "message": "Nalas ML Costing Engine is running",
         "version": "1.0.0",
         "ml_available": predictor.is_ml_available if is_up else False,
-        "docs": "/docs"
+        "docs": "/docs",
+        "health_check": "/health"
     }
 
 
@@ -263,7 +265,8 @@ async def predict_cost(request: CostPredictionRequest):
         raise CostingError("ML_500", f"Internal error: {str(e)}")
 
 
-@app.get("/ml/health", response_model=HealthResponse, dependencies=[Depends(get_api_key)])
+@app.get("/health", response_model=HealthResponse)
+@app.get("/ml/health", response_model=HealthResponse)
 async def health_check():
     """Service health check."""
     is_healthy = predictor is not None and predictor._initialized
