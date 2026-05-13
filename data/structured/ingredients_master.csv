@@ -1,351 +1,351 @@
 ingredient_id,ingredient_name,category,unit,price_per_unit,is_perishable,last_updated
-ING-001,NAME,Description,kg,0.0,False,2026-04-17
-ING-002,GARBAGE COVER - XL,Cleaning Materials,kg,0.0,False,2026-04-17
-ING-003,DISHWASH LIQUID (SOAP OIL),Cleaning Materials,kg,0.0,False,2026-04-17
-ING-004,DISHWASH BAR,Cleaning Materials,kg,0.0,False,2026-04-17
-ING-005,HEAD CAP (PKT),Other'S,kg,0.0,False,2026-04-17
-ING-006,SURGICAL HAND GLOVES (PKT),Other'S,kg,0.0,False,2026-04-17
-ING-007,GG PASTE,Paste,kg,20.0,False,2026-04-17
-ING-008,PICKLE (MANGO THOKKU),Provisions,kg,0.0,False,2026-04-17
-ING-009,PICKLE (MANGO ),Provisions,kg,4.0,False,2026-04-17
-ING-010,PICKLE (NARTHANGAI),Provisions,kg,1.5,False,2026-04-17
-ING-011,ROCK SALT,Provisions,kg,30.0,False,2026-04-17
-ING-012,SALT,Provisions,kg,23.0,False,2026-04-17
-ING-013,SUGAR,Provisions,kg,23.0,False,2026-04-17
-ING-014,VELLAM,Provisions,kg,6.0,False,2026-04-17
-ING-015,TEA      POWDER,Provisions,kg,0.0,False,2026-04-17
-ING-016,COFFEE POWDER,Provisions,kg,2.0,False,2026-04-17
-ING-017,GREEN CHILLI SAUCE (700 ML),Provisions,kg,0.0,False,2026-04-17
-ING-018,SOYA SAUCE (700 ML),Provisions,kg,0.0,False,2026-04-17
-ING-019,TOMATO SAUCE (1 LTR),Provisions,kg,0.0,False,2026-04-17
-ING-020,PAPAD (APPALAM) - ROUND,Provisions,kg,0.0,False,2026-04-17
-ING-021,VATHAL,Provisions,kg,5.0,False,2026-04-17
-ING-022,SUNFLOWER OIL,Provisions,kg,40.0,False,2026-04-17
-ING-023,COCONUT    OIL,Provisions,kg,17.0,False,2026-04-17
-ING-024,GROUNUT    OIL,Provisions,kg,5.0,False,2026-04-17
-ING-025,GINGELLY    OIL,Provisions,kg,17.0,False,2026-04-17
-ING-026,WHEAT     ATTA,Provisions,kg,35.0,False,2026-04-17
-ING-027,CORN FLOOR,Provisions,kg,4.0,False,2026-04-17
-ING-028,RICE  FLOOR,Provisions,kg,0.0,False,2026-04-17
-ING-029,MAIDA,Provisions,kg,0.0,False,2026-04-17
-ING-030,KELANGHU MAAVU,Provisions,kg,0.0,False,2026-04-17
-ING-031,SOYA,Provisions,kg,0.0,False,2026-04-17
-ING-032,NOODLE,Provisions,kg,0.0,False,2026-04-17
-ING-033,SOYA BEAN,Provisions,kg,0.0,False,2026-04-17
-ING-034,GHEE,Provisions,kg,10.0,False,2026-04-17
-ING-035,KADALAI FLOOR,Provisions,kg,1.0,False,2026-04-17
-ING-036,APPALAM,Provisions,kg,1.0,False,2026-04-17
-ING-037,KOLLU,Rice & Others,kg,2.0,False,2026-04-17
-ING-038,THUVARAM PARUPPU       (TOOR DHAAL),Rice & Others,kg,20.0,False,2026-04-17
-ING-039,PAASI        PARUPPU     (MOONG DHAL),Rice & Others,kg,18.0,False,2026-04-17
-ING-040,KADALAI     PARUPPU,Rice & Others,kg,5.0,False,2026-04-17
-ING-041,VADAI       PARUPPU,Rice & Others,kg,2.0,False,2026-04-17
-ING-042,KARUPPU   SUNDAL,Rice & Others,kg,9.75,False,2026-04-17
-ING-043,CHENNA,Rice & Others,kg,7.5,False,2026-04-17
-ING-044,PACHAI      PAYYURU,Rice & Others,kg,5.0,False,2026-04-17
-ING-045,THATTA      PAYYURU,Rice & Others,kg,0.0,False,2026-04-17
-ING-046,PACHAI      KADALAI,Rice & Others,kg,0.0,False,2026-04-17
-ING-047,POTTU KADALAI,Rice & Others,kg,10.0,False,2026-04-17
-ING-048,VARUTHA    KADALAI,Rice & Others,kg,0.6,False,2026-04-17
-ING-049,THALIPPU      ULLUNDHU,Rice & Others,kg,0.0,False,2026-04-17
-ING-050,URUTTU      ULLUNDHU,Rice & Others,kg,39.0,False,2026-04-17
-ING-051,VELLAI       RAVA,Rice & Others,kg,0.0,False,2026-04-17
-ING-052,SAMABA      RAVA,Rice & Others,kg,29.0,False,2026-04-17
-ING-053,SAMIYA,Rice & Others,kg,4.0,False,2026-04-17
-ING-054,IDLI                 RICE,Rice & Others,kg,50.0,False,2026-04-17
-ING-055,SS                   RICE,Rice & Others,kg,45.0,False,2026-04-17
-ING-056,RAW               RICE,Rice & Others,kg,0.0,False,2026-04-17
-ING-057,BIRYANI         RICE,Rice & Others,kg,11.0,False,2026-04-17
-ING-058,BIRYANI         RICE  KP,Rice & Others,kg,100.0,False,2026-04-17
-ING-059,PACHAI         RICE,Rice & Others,kg,16.0,False,2026-04-17
-ING-060,JAVVU ARUSE,Rice & Others,kg,2.0,False,2026-04-17
-ING-061,BASMATHI RICE,Rice & Others,kg,1.0,False,2026-04-17
-ING-062,PAYASA RAVAI WHEET,Rice & Others,kg,3.0,False,2026-04-17
-ING-063,BAY LEAF,Spices,kg,0.9,False,2026-04-17
-ING-064,BLACK PEPPER CORN,Spices,kg,5.75,False,2026-04-17
-ING-065,BLACK PEPPER POWDER,Spices,kg,0.0,False,2026-04-17
-ING-066,PATTAI                            (CINNAMON),Spices,kg,1.0,False,2026-04-17
-ING-067,KIRAMBU                              (CLOVES),Spices,kg,2.22,False,2026-04-17
-ING-068,ELLAKAI                                  (ELACHI),Spices,kg,0.85,False,2026-04-17
-ING-069,SOMBU                                 (FENNEL),Spices,kg,2.0,False,2026-04-17
-ING-070,SEERAGAM       (JEERA/ CUMIN SEEDS),Spices,kg,6.0,False,2026-04-17
-ING-071,KASA KASA,Spices,kg,0.5,False,2026-04-17
-ING-072,PULLI                                 (TAMARIND),Spices,kg,12.5,False,2026-04-17
-ING-073,RAW MALLI                       (CORIANDER),Spices,kg,2.0,False,2026-04-17
-ING-074,VENDHAYAM        (FENUGREEK SEEDS),Spices,kg,7.2,False,2026-04-17
-ING-075,KADUGU                    (MUSTARD SEED),Spices,kg,3.3,False,2026-04-17
-ING-076,RED CHILLI         - LONG,Spices,kg,2.0,False,2026-04-17
-ING-077,RED CHILLI         - ROUND,Spices,kg,2.0,False,2026-04-17
-ING-078,TURMERIC             POWDER,Spices,kg,3.5,False,2026-04-17
-ING-079,CURRY  MASALA     POWDER,Spices,kg,1.0,False,2026-04-17
-ING-080,MALLI                   POWDER,Spices,kg,10.5,False,2026-04-17
-ING-081,SAMBAR MASALA      POWDER,Spices,kg,18.5,False,2026-04-17
-ING-082,KASHMIRI CHILLI       POWDER,Spices,kg,0.0,False,2026-04-17
-ING-083,CHILLY     MASALA     POWDER,Spices,kg,9.0,False,2026-04-17
-ING-084,MUTTON MASALA     POWDER,Spices,kg,2.0,False,2026-04-17
-ING-085,CHICKEN MASALA    POWDER,Spices,kg,1.7,False,2026-04-17
-ING-086,GARAM MASALA       POWDER,Spices,kg,1.5,False,2026-04-17
-ING-087,ASAFOETIDA         POWDER (LG),Spices,kg,0.65,False,2026-04-17
-ING-088,ASAFOETIDA        CAKE     (LG),Spices,kg,0.4,False,2026-04-17
-ING-089,IDLI PODI,Spices,kg,2.6,False,2026-04-17
-ING-090,SUNDAI  VATHAL,Spices,kg,1.7,False,2026-04-17
-ING-091,CASHEW NUT (THOOL),Spices,kg,5.0,False,2026-04-17
-ING-092,KASTHURI METHI,Spices,kg,0.5,False,2026-04-17
-ING-093,KALPASI,Spices,kg,0.15,False,2026-04-17
-ING-094,ANNACHI POO,Spices,kg,0.25,False,2026-04-17
-ING-095,DRY GRAPES,Spices,kg,0.0,False,2026-04-17
-ING-096,PHENOYL (700 ML),Cleaning Materials,kg,17.0,False,2026-04-17
-ING-097,SCRUBBER - DISHWASH,Cleaning Materials,kg,10.0,False,2026-04-17
-ING-098,BUTTER,Dairy Products,kg,170.0,False,2026-04-17
-ING-099,CURD,Dairy Products,kg,62.0,False,2026-04-17
-ING-100,MILK,Dairy Products,kg,58.0,False,2026-04-17
-ING-101,CREAM,Dairy Products,kg,170.0,False,2026-04-17
-ING-102,PANNER,Dairy Products,kg,330.0,False,2026-04-17
-ING-103,BREAD,Dairy Products,kg,100.0,False,2026-04-17
-ING-104,CASHEW NUT (1/4) OR (1/2),Dry Fruits,kg,460.0,False,2026-04-17
-ING-105,CHICKEN - BONELESS,Meat & Poultry,kg,270.0,False,2026-04-17
-ING-106,CHICKEN - JANATHA,Meat & Poultry,kg,55.0,False,2026-04-17
-ING-107,CHICKEN - TRIMMING,Meat & Poultry,kg,190.0,False,2026-04-17
-ING-108,CHICKEN - WHOLE BIRD (SKINLESS),Meat & Poultry,kg,140.0,False,2026-04-17
-ING-109,MUTTON - BONELESS,Meat & Poultry,kg,,False,2026-04-17
-ING-110,MUTTON - FAT,Meat & Poultry,kg,330.0,False,2026-04-17
-ING-111,EGG,Meat & Poultry,kg,5.1,False,2026-04-17
-ING-112,PRAWNS WASHED,Meat & Poultry,kg,450.0,False,2026-04-17
-ING-113,CRAB BONELESS,Meat & Poultry,kg,480.0,False,2026-04-17
-ING-114,MUTTON BONELESS,Meat & Poultry,kg,830.0,False,2026-04-17
-ING-115,FISH,Meat & Poultry,kg,200.0,False,2026-04-17
-ING-116,GINGER PASTE,Paste,kg,50.0,False,2026-04-17
-ING-117,GARLIC PASTE,Paste,kg,50.0,False,2026-04-17
-ING-118,IDLY BATTER,Provisions,kg,30.0,False,2026-04-17
-ING-119,PICKLE (MANGO THOKKU- 777 BRAND),Provisions,kg,50.0,False,2026-04-17
-ING-120,TAMARIND (PULI),Provisions,kg,125.0,False,2026-04-17
-ING-121,TEA POWDER,Provisions,kg,370.0,False,2026-04-17
-ING-122,REFIND OIL,Provisions,kg,162.0,False,2026-04-17
-ING-123,DRINKING WATER CAN (20 LTRS),Provisions,kg,20.0,False,2026-04-17
-ING-124,VINEGAR (1 LTR),Provisions,kg,16.0,False,2026-04-17
-ING-125,COCONU OIL,Provisions,kg,230.0,False,2026-04-17
-ING-126,GINGELLY OIL,Provisions,kg,250.0,False,2026-04-17
-ING-127,PEANUT OIL,Provisions,kg,200.0,False,2026-04-17
-ING-128,BASMATI RICE,Rice & Others,kg,102.0,False,2026-04-17
-ING-129,BENGAL GRAM DHAL (KADALAI PARUPPU),Rice & Others,kg,77.0,False,2026-04-17
-ING-130,BOILED RICE,Rice & Others,kg,38.0,False,2026-04-17
-ING-131,CORN FLOUR,Rice & Others,kg,19.64,False,2026-04-17
-ING-132,FLAT RICE - THICK (AVAL - GETTI),Rice & Others,kg,54.0,False,2026-04-17
-ING-133,MAIDA (REFINED FLOUR),Rice & Others,kg,38.0,False,2026-04-17
-ING-134,MOONG DAAL (PAASI PARUPPU),Rice & Others,kg,102.0,False,2026-04-17
-ING-135,RICE - SEERAGASAMBA,Rice & Others,kg,92.0,False,2026-04-17
-ING-136,RAWA (SOOJI),Rice & Others,kg,43.0,False,2026-04-17
-ING-137,TOOR DHAL (THUVARAM PARUPPU),Rice & Others,kg,100.0,False,2026-04-17
-ING-138,URAD DHAL (ULUTHAM PARUPPU),Rice & Others,kg,125.0,False,2026-04-17
-ING-139,VERMICILI (SEMIYA) - SAVORITE,Rice & Others,kg,72.0,False,2026-04-17
-ING-140,WHEAT FLOUR (ATTA),Rice & Others,kg,36.0,False,2026-04-17
-ING-141,WHITE CHANNA,Rice & Others,kg,80.0,False,2026-04-17
-ING-142,RICE FLOUR,Rice & Others,kg,40.0,False,2026-04-17
-ING-143,BESAN FLOUR,Rice & Others,kg,80.0,False,2026-04-17
-ING-144,COCONUT POWDER (DEOILED),Rice & Others,kg,30.0,False,2026-04-17
-ING-145,VADAI PARUPPU,Rice & Others,kg,104.0,False,2026-04-17
-ING-146,CARDAMOM (ELACHI),Spices,kg,1750.0,False,2026-04-17
-ING-147,CHANNA MASALA,Spices,kg,514.3,False,2026-04-17
-ING-148,CHICKEN MASALA (SHAKTHI),Spices,kg,360.0,False,2026-04-17
-ING-149,CHILLI POWDER (SHAKTHI),Spices,kg,180.0,False,2026-04-17
-ING-150,CINNAMON (PATTAI),Spices,kg,260.0,False,2026-04-17
-ING-151,CLOVES (KIRAMBU),Spices,kg,620.0,False,2026-04-17
-ING-152,CORIANDER POWDER (DHAINYA POWDER),Spices,kg,180.0,False,2026-04-17
-ING-153,CORIANDER SEEDS-WHOLE (DHANIYA),Spices,kg,90.0,False,2026-04-17
-ING-154,CUMIN SEEDS (JEERA),Spices,kg,240.0,False,2026-04-17
-ING-155,FENNEL (SOMBU),Spices,kg,200.0,False,2026-04-17
-ING-156,FENUGREEK SEEDS (VENDHAYAM),Spices,kg,57.14,False,2026-04-17
-ING-157,FRIED GRAM DHAL (UDACHAKADALAI),Spices,kg,80.0,False,2026-04-17
-ING-158,GARAM MASALA (EVEREST),Spices,kg,400.0,False,2026-04-17
-ING-159,GROUNDNUT,Spices,kg,125.0,False,2026-04-17
-ING-160,MUSTARD SEED,Spices,kg,72.0,False,2026-04-17
-ING-161,RED CHILLI - LONG,Spices,kg,250.0,False,2026-04-17
-ING-162,RED CHILLI - ROUND,Spices,kg,210.0,False,2026-04-17
-ING-163,SAMBAR MASALA (SHAKTHI),Spices,kg,250.0,False,2026-04-17
-ING-164,TURMERIC POWDER,Spices,kg,100.0,False,2026-04-17
-ING-165,WHITE PEPPER POWDER,Spices,kg,70.0,False,2026-04-17
-ING-166,KOLAPASI MASALA POWDER,Spices,kg,480.0,False,2026-04-17
-ING-167,KEEMA MASALA POWDER,Spices,kg,450.0,False,2026-04-17
-ING-168,CHUKKA MASALA POWDER,Spices,kg,600.0,False,2026-04-17
-ING-169,MUTTON VARUVAL POWDER,Spices,kg,550.0,False,2026-04-17
-ING-170,PRAWN MASALA POWDER,Spices,kg,550.0,False,2026-04-17
-ING-171,GARAM MASALA POWDER,Spices,kg,850.0,False,2026-04-17
-ING-172,KADAI MASALA,Spices,kg,79.0,False,2026-04-17
-ING-173,KASHMIRI CHILLI,Spices,kg,550.0,False,2026-04-17
-ING-174,ASAFOETIDA POWDER (LG),Spices,kg,55.0,False,2026-04-17
-ING-175,GREEN CHICKEN MASALA,Spices,kg,550.0,False,2026-04-17
-ING-176,BIRIYANI MASALA POWDER,Spices,kg,600.0,False,2026-04-17
-ING-177,CHANGEZI MASALA POWDER,Spices,kg,450.0,False,2026-04-17
-ING-178,KASOORI METHI,Spices,kg,1000.0,False,2026-04-17
-ING-179,CINNAMON (CEYLON),Spices,kg,1350.0,False,2026-04-17
-ING-180,EILACHI,Spices,kg,1900.0,False,2026-04-17
-ING-181,LPG CYLINDER,Utilities,kg,1250.0,False,2026-04-17
-ING-182,CORINDER LEAVES,Vegetable & Fruits,kg,90.0,False,2026-04-17
-ING-183,BEANS FRENCH,Vegetable & Fruits,kg,95.0,False,2026-04-17
-ING-184,BRINJAL,Vegetable & Fruits,kg,25.0,False,2026-04-17
-ING-185,CABBAGE,Vegetable & Fruits,kg,26.0,False,2026-04-17
-ING-186,CAPSICUM GREEN,Vegetable & Fruits,kg,58.0,False,2026-04-17
-ING-187,CARROT,Vegetable & Fruits,kg,38.0,False,2026-04-17
-ING-188,COCONUT,Vegetable & Fruits,kg,100.0,False,2026-04-17
-ING-189,CUCUMBER,Vegetable & Fruits,kg,35.0,False,2026-04-17
-ING-190,CURRY LEAVES,Vegetable & Fruits,kg,50.0,False,2026-04-17
-ING-191,GARLIC,Vegetable & Fruits,kg,130.0,False,2026-04-17
-ING-192,GINGER FRESH,Vegetable & Fruits,kg,100.0,False,2026-04-17
-ING-193,GREEN CHILLI,Vegetable & Fruits,kg,55.0,False,2026-04-17
-ING-194,LEMON,Vegetable & Fruits,kg,3.0,False,2026-04-17
-ING-195,MINT LEAVES,Vegetable & Fruits,kg,75.0,False,2026-04-17
-ING-196,ONIONS,Vegetable & Fruits,kg,60.0,False,2026-04-17
-ING-197,POTATO,Vegetable & Fruits,kg,22.0,False,2026-04-17
-ING-198,SMALL ONIONS,Vegetable & Fruits,kg,150.0,False,2026-04-17
-ING-199,TOMATO COUNTRY,Vegetable & Fruits,kg,30.0,False,2026-04-17
-ING-200,CAUIFLOWER,Vegetable & Fruits,kg,35.0,False,2026-04-17
-ING-201,COPRA,Vegetable & Fruits,kg,100.0,False,2026-04-17
-ING-202,GARLIC DEHYRDATED,Vegetable & Fruits,kg,120.0,False,2026-04-17
-ING-203,PINEAPPLE,Vegetable & Fruits,kg,35.0,False,2026-04-17
-ING-204,STOCK WATER,Other,kg,15.0,False,2026-04-17
-ING-205,CURRY LEAF,Other,kg,60.0,False,2026-04-17
-ING-206,MALLI,Other,kg,60.0,False,2026-04-17
-ING-207,PULI,Other,kg,200.0,False,2026-04-17
-ING-208,LUNCH SAMBAR,Other,kg,0.0,False,2026-04-17
-ING-209,TOMATO RED,Other,kg,0.0,False,2026-04-17
-ING-210,ONION SMALL,Other,kg,0.0,False,2026-04-17
-ING-211,ONION BIG,Other,kg,0.0,False,2026-04-17
-ING-212,GREEN CHILLY,Other,kg,0.0,False,2026-04-17
-ING-213,DRUM STICK,Other,kg,0.0,False,2026-04-17
-ING-214,OIL,Other,kg,0.0,False,2026-04-17
-ING-215,MUSTARD,Other,kg,0.0,False,2026-04-17
-ING-216,CUMIN SEEDS,Other,kg,0.0,False,2026-04-17
-ING-217,URAD DHAL,Other,kg,0.0,False,2026-04-17
-ING-218,RED CHILLY,Other,kg,0.0,False,2026-04-17
-ING-219,CHILLY POWDER,Other,kg,0.0,False,2026-04-17
-ING-220,MALLI POWDER,Other,kg,0.0,False,2026-04-17
-ING-221,SAMBAR POWDER,Other,kg,0.0,False,2026-04-17
-ING-222,L.G    POWDER,Other,kg,0.0,False,2026-04-17
-ING-223,TOOR DHAL,Other,kg,0.0,False,2026-04-17
-ING-224,MALLI LEAF,Other,kg,0.0,False,2026-04-17
-ING-225,RASAM,Other,kg,0.0,False,2026-04-17
-ING-226,KARUVAPILAI,Other,kg,0.0,False,2026-04-17
-ING-227,FENUGREEK,Other,kg,0.0,False,2026-04-17
-ING-228,PEPPER,Other,kg,0.0,False,2026-04-17
-ING-229,L.G,Other,kg,0.0,False,2026-04-17
-ING-230,MALLI LEAFS,Other,kg,0.0,False,2026-04-17
-ING-231,COCONUT OIL,Other,kg,0.0,False,2026-04-17
-ING-232,PASI PARRUPU,Other,kg,0.0,False,2026-04-17
-ING-233,BENGAL GRAM DHAL,Other,kg,0.0,False,2026-04-17
-ING-234,ONION,Other,kg,0.0,False,2026-04-17
-ING-235,PAASI PARUPPU,Other,kg,0.0,False,2026-04-17
-ING-236,TURMERIC,Other,kg,0.0,False,2026-04-17
-ING-237,MALLI LEAVES,Other,kg,0.0,False,2026-04-17
-ING-238,PULI KUZHAMBU,Other,kg,0.0,False,2026-04-17
-ING-239,GREE CHILLY,Other,kg,0.0,False,2026-04-17
-ING-240,GINGILLY OIL,Other,kg,0.0,False,2026-04-17
-ING-241,VANDHAYAM,Other,kg,0.0,False,2026-04-17
-ING-242,COCONUT (GRINDED),Other,kg,0.0,False,2026-04-17
-ING-243,ANI SEEDS,Other,kg,0.0,False,2026-04-17
-ING-244,CASHEW  NUTS,Other,kg,0.0,False,2026-04-17
-ING-245,MOOR KUZHABU,Other,kg,0.0,False,2026-04-17
-ING-246,CASHEW NUT,Other,kg,0.0,False,2026-04-17
-ING-247,VELLAI PUSANNI,Other,kg,0.0,False,2026-04-17
-ING-248,CUTLET,Other,kg,0.0,False,2026-04-17
-ING-249,ELACHI,Other,kg,0.0,False,2026-04-17
-ING-250,GINGER GARLIC PASTE,Other,kg,0.0,False,2026-04-17
-ING-251,CHICKEN OR MUTTON MASALA,Other,kg,0.0,False,2026-04-17
-ING-252,PORIYAL,Other,kg,0.0,False,2026-04-17
-ING-253,COCONUT GRINDED,Other,kg,0.0,False,2026-04-17
-ING-254,L.G POWDER,Other,kg,0.0,False,2026-04-17
-ING-255,VEGETABLES,Other,kg,0.0,False,2026-04-17
-ING-256,KOOTU,Other,kg,0.0,False,2026-04-17
-ING-257,PASI PARUPPU,Other,kg,0.0,False,2026-04-17
-ING-258,KARA CURRY,Other,kg,0.0,False,2026-04-17
-ING-259,PEANUT,Other,kg,0.0,False,2026-04-17
-ING-260,CHICKEN AND MUTTON MASALA,Other,kg,0.0,False,2026-04-17
-ING-261,MALI LEAVES,Other,kg,0.0,False,2026-04-17
-ING-262,PARUPPU VADAI,Other,kg,0.0,False,2026-04-17
-ING-263,RICE FLOOR,Other,kg,0.0,False,2026-04-17
-ING-264,KEERAI,Other,kg,0.0,False,2026-04-17
-ING-265,GINGER,Other,kg,0.0,False,2026-04-17
-ING-266,PAYASAM,Other,kg,0.0,False,2026-04-17
-ING-267,PARUPPU,Other,kg,0.0,False,2026-04-17
-ING-268,TIFFEN SAMBAR,Other,kg,0.0,False,2026-04-17
-ING-269,UPMA,Other,kg,0.0,False,2026-04-17
-ING-270,SAMBA RAVA,Other,kg,0.0,False,2026-04-17
-ING-271,PONGAL,Other,kg,0.0,False,2026-04-17
-ING-272,CASHEW NUTS,Other,kg,0.0,False,2026-04-17
-ING-273,RICE,Other,kg,0.0,False,2026-04-17
-ING-274,RAVA KICHADI,Other,kg,0.0,False,2026-04-17
-ING-275,WHITE RAVA,Other,kg,0.0,False,2026-04-17
-ING-276,POORI MASALA,Other,kg,0.0,False,2026-04-17
-ING-277,ULLUNDHU VADAI,Other,kg,0.0,False,2026-04-17
-ING-278,CURD RICE,Other,kg,0.0,False,2026-04-17
-ING-279,VEG BIRYANI,Other,kg,0.0,False,2026-04-17
-ING-280,PATTAI,Other,kg,0.0,False,2026-04-17
-ING-281,CLOVES,Other,kg,0.0,False,2026-04-17
-ING-282,BIRYANI RICE,Other,kg,0.0,False,2026-04-17
-ING-283,CHICKEN OR MUTTON BIRYANI,Other,kg,0.0,False,2026-04-17
-ING-284,MALLI   POWDER,Other,kg,0.0,False,2026-04-17
-ING-285,MUTTON OR CHICKEN MASALA,Other,kg,0.0,False,2026-04-17
-ING-286,GHEE RICE,Other,kg,0.0,False,2026-04-17
-ING-287,KADALAI CURRY,Other,kg,0.0,False,2026-04-17
-ING-288,MALLI RAW,Other,kg,0.0,False,2026-04-17
-ING-289,COCONUT (GRAINDED),Other,kg,0.0,False,2026-04-17
-ING-290,CHICKEN OR MUTTON KULAMBHU,Other,kg,0.0,False,2026-04-17
-ING-291,CURRY MASALA,Other,kg,0.0,False,2026-04-17
-ING-292,PANNER BUTTER MASALA,Other,kg,0.0,False,2026-04-17
-ING-293,KASHMIRI CHILLY POWDER,Other,kg,0.0,False,2026-04-17
-ING-294,KAUSTHURI METHI,Other,kg,0.0,False,2026-04-17
-ING-295,TOMATO SAUCE,Other,kg,0.0,False,2026-04-17
-ING-296,GARAM MASALA,Other,kg,0.0,False,2026-04-17
-ING-297,CAPSICUM,Other,kg,0.0,False,2026-04-17
-ING-298,KARA CHATNI,Other,kg,0.0,False,2026-04-17
-ING-299,TERMERIC POWDER,Other,kg,0.0,False,2026-04-17
-ING-300,TOMATO CHATNI,Other,kg,0.0,False,2026-04-17
-ING-301,COCONUT CHATNI,Other,kg,0.0,False,2026-04-17
-ING-302,TEA,Other,kg,0.0,False,2026-04-17
-ING-303,SUKKU PAL,Other,kg,0.0,False,2026-04-17
-ING-304,SUKKU POWDER,Other,kg,0.0,False,2026-04-17
-ING-305,K CKN FRY,Other,kg,0.0,False,2026-04-17
-ING-306,GREEN CHILLIES (GRAMS),Other,kg,0.0,False,2026-04-17
-ING-307,MASALA POWDER,Other,kg,0.0,False,2026-04-17
-ING-308,CHICKEN KDF,Other,kg,0.0,False,2026-04-17
-ING-309,REFINED OIL,Other,kg,0.0,False,2026-04-17
-ING-310,CURRY LEAVES PIECES,Other,kg,0.0,False,2026-04-17
-ING-311,CRUSHED GARLIC,Other,kg,0.0,False,2026-04-17
-ING-312,BIG ONIONS CHOPPED,Other,kg,0.0,False,2026-04-17
-ING-313,NOW ADD MARINATE AND FRY,Other,kg,0.0,False,2026-04-17
-ING-314,ADD COCONUT OIL,Other,kg,0.0,False,2026-04-17
-ING-315,YIELD,Other,kg,0.0,False,2026-04-17
-ING-316,COST PER GM,Other,kg,0.0,False,2026-04-17
-ING-317,INGREDIENTS,Other,kg,0.0,False,2026-04-17
-ING-318,CINNAMON,Other,kg,0.0,False,2026-04-17
-ING-319,ELAICHI,Other,kg,0.0,False,2026-04-17
-ING-320,ONION PEELED,Other,kg,0.0,False,2026-04-17
-ING-321,CORRIANDER POWDER,Other,kg,0.0,False,2026-04-17
-ING-322,CHILLI POWDER,Other,kg,0.0,False,2026-04-17
-ING-323,CKN MASALA POWDER,Other,kg,0.0,False,2026-04-17
-ING-324,KASHMIRI CHILLIW POWDER,Other,kg,0.0,False,2026-04-17
-ING-325,CKN BONE,Other,kg,0.0,False,2026-04-17
-ING-326,COC OIL,Other,kg,0.0,False,2026-04-17
-ING-327,CASHEW THOOL,Other,kg,0.0,False,2026-04-17
-ING-328,COCONUT FULL,Other,kg,0.0,False,2026-04-17
-ING-329,C,Other,kg,0.0,False,2026-04-17
-ING-330,COST FOR 25 KG NET WEIGHT,Other,kg,0.0,False,2026-04-17
-ING-331,COST PER KG NET WEIGHT,Other,kg,0.0,False,2026-04-17
-ING-332,CHANGEZI MASALA,Other,kg,0.0,False,2026-04-17
-ING-333,CASHEW,Other,kg,0.0,False,2026-04-17
-ING-334,SAUTEE ONION+TOM+ CASHEW THEN MAKE A PASTE,Other,kg,0.0,False,2026-04-17
-ING-335,PER GM,Other,kg,0.0,False,2026-04-17
-ING-336,PER KG CHANGEZI GRAVY,Other,kg,0.0,False,2026-04-17
-ING-337,PER KG SOYA CHANGEZI GRAVY (100 GMS OF SOYA),Other,kg,0.0,False,2026-04-17
-ING-338,INGREDIENT,Other,kg,0.0,False,2026-04-17
-ING-339,MUTTON VARUVAL,Other,kg,0.0,False,2026-04-17
-ING-340,WATER,Other,kg,0.0,False,2026-04-17
-ING-341,MUTTON VARUVAL MASALA,Other,kg,0.0,False,2026-04-17
-ING-342,FC,Other,kg,0.0,False,2026-04-17
-ING-343,RETAIL COST,Other,kg,0.0,False,2026-04-17
-ING-344,AFTER DISCOUNT,Other,kg,0.0,False,2026-04-17
-ING-345,AFTER DELIVERY,Other,kg,0.0,False,2026-04-17
-ING-346,NET MARGIN ON DELIVERY,Other,kg,0.0,False,2026-04-17
-ING-347,NET MARGIN ON TAKEAWAY,Other,kg,0.0,False,2026-04-17
-ING-348,FC % ON MRP,Other,kg,0.0,False,2026-04-17
-ING-349,FC % ON DELIVERY,Other,kg,0.0,False,2026-04-17
-ING-350,FC % ON TAKEAWAY,Other,kg,0.0,False,2026-04-17
+184ae0c5-5f03-4578-ad31-8e1700bc816d,"NAME","Uncategorized",kg,0.00,false,2026-04-17
+04f94bf9-1cf5-4e2a-b1d0-fb36654e5e36,"GARBAGE COVER - XL","Uncategorized",kg,0.00,false,2026-04-17
+a52120a4-b267-43a7-965e-0146492aea14,"DISHWASH LIQUID (SOAP OIL)","Uncategorized",kg,0.00,false,2026-04-17
+deb7d2f6-ad85-439d-8cfc-a15326f73b5f,"DISHWASH BAR","Uncategorized",kg,0.00,false,2026-04-17
+ec6db8aa-a387-4b9a-af52-b8ece300f828,"HEAD CAP (PKT)","Uncategorized",kg,0.00,false,2026-04-17
+b3183535-b85a-4848-9f36-0b1866e56678,"SURGICAL HAND GLOVES (PKT)","Uncategorized",kg,0.00,false,2026-04-17
+dfd24d46-8ae4-4fdb-bd20-4b661ea123e9,"GG PASTE","Uncategorized",kg,20.00,false,2026-04-17
+9be7c938-22e8-4838-8036-fe0f750e688b,"PICKLE (MANGO THOKKU)","Uncategorized",kg,0.00,false,2026-04-17
+ab78123a-611f-4ce3-8020-97d3ec12d3c7,"PICKLE (MANGO )","Uncategorized",kg,4.00,false,2026-04-17
+4e3de2bc-8031-492f-aed5-c340ceb8d8ff,"PICKLE (NARTHANGAI)","Uncategorized",kg,1.50,false,2026-04-17
+dd7b1af2-d6c9-4a9e-b565-e658461d9e8d,"ROCK SALT","Uncategorized",kg,30.00,false,2026-04-17
+b2e6959b-46b8-45ef-801d-0b157d71e77c,"SALT","Uncategorized",kg,23.00,false,2026-04-17
+191fc413-efa1-4260-ab41-43795e1501d5,"SUGAR","Uncategorized",kg,23.00,false,2026-04-17
+45f0462b-8189-4192-a6e2-01cedf95463e,"VELLAM","Uncategorized",kg,6.00,false,2026-04-17
+f3b20888-add0-40d9-b940-7ddb611d21c2,"TEA      POWDER","Uncategorized",kg,0.00,false,2026-04-17
+e5b65c2c-a9ed-46e6-b05d-c7d443d37bf9,"COFFEE POWDER","Uncategorized",kg,2.00,false,2026-04-17
+bce46331-3a59-4ed5-b88b-864f092c6943,"GREEN CHILLI SAUCE (700 ML)","Uncategorized",kg,0.00,false,2026-04-17
+06b5fe1b-ff6f-4e68-a1ca-b28ce967658d,"SOYA SAUCE (700 ML)","Uncategorized",kg,0.00,false,2026-04-17
+71122d0c-a196-4d41-8401-590d6af540e1,"TOMATO SAUCE (1 LTR)","Uncategorized",kg,0.00,false,2026-04-17
+7166e35c-29f8-496c-abf9-45c8fffa0454,"PAPAD (APPALAM) - ROUND","Uncategorized",kg,0.00,false,2026-04-17
+a410bee6-ae54-491b-8c48-76248f79333a,"VATHAL","Uncategorized",kg,5.00,false,2026-04-17
+8c44933e-b81d-4a20-b862-b09e17311bb9,"SUNFLOWER OIL","Uncategorized",kg,40.00,false,2026-04-17
+029c5c00-07b0-4b27-96e7-58bd72fa0bb8,"COCONUT    OIL","Uncategorized",kg,17.00,false,2026-04-17
+4c192f03-ef35-4385-b6fe-ee33fe75b93d,"GROUNUT    OIL","Uncategorized",kg,5.00,false,2026-04-17
+be0cbeed-087e-4d45-91fe-0f5492435537,"GINGELLY    OIL","Uncategorized",kg,17.00,false,2026-04-17
+9ba8028a-5ff1-4b52-8df9-79b7ceb5dff2,"WHEAT     ATTA","Uncategorized",kg,35.00,false,2026-04-17
+aa87d405-9d71-4b20-939c-d657e4d00f2c,"CORN FLOOR","Uncategorized",kg,4.00,false,2026-04-17
+80986573-ba68-41bc-b07d-233135dbe303,"RICE  FLOOR","Uncategorized",kg,0.00,false,2026-04-17
+42403275-e8b8-452e-b58e-94bab153ef3a,"MAIDA","Uncategorized",kg,0.00,false,2026-04-17
+02e303ac-d03a-4981-b59d-1bf3920754e4,"KELANGHU MAAVU","Uncategorized",kg,0.00,false,2026-04-17
+e6d3c3b2-669b-4334-a47b-5bbb57828580,"SOYA","Uncategorized",kg,0.00,false,2026-04-17
+45fb37d2-284b-41d0-ac40-8e0ca2e238e1,"NOODLE","Uncategorized",kg,0.00,false,2026-04-17
+e2a099fe-5080-4b83-aecb-a088d96c78a0,"SOYA BEAN","Uncategorized",kg,0.00,false,2026-04-17
+ff8d07c4-e838-4fb8-981c-7ad413cfe4b0,"GHEE","Uncategorized",kg,10.00,false,2026-04-17
+b41c4715-cf93-43f6-9dee-66339fc867aa,"KADALAI FLOOR","Uncategorized",kg,1.00,false,2026-04-17
+c892d29e-5eb5-4bd4-90f1-a8835326c646,"APPALAM","Uncategorized",kg,1.00,false,2026-04-17
+a6310c50-cbe6-4f85-9c72-0eb845aeddaa,"KOLLU","Uncategorized",kg,2.00,false,2026-04-17
+bf7d1c69-f6a0-4e23-99dd-64d5d04ccf53,"THUVARAM PARUPPU       (TOOR DHAAL)","Uncategorized",kg,20.00,false,2026-04-17
+a12425e6-7e96-462c-9129-c5acb6cb41db,"PAASI        PARUPPU     (MOONG DHAL)","Uncategorized",kg,18.00,false,2026-04-17
+fabec2cc-a733-47b6-9810-517162b127fb,"KADALAI     PARUPPU","Uncategorized",kg,5.00,false,2026-04-17
+2b4ae054-a96e-4baf-bcf8-d0471a5f3bf8,"VADAI       PARUPPU","Uncategorized",kg,2.00,false,2026-04-17
+c7ba0982-91fb-4bf5-9069-3c15dc21c5ac,"KARUPPU   SUNDAL","Uncategorized",kg,9.75,false,2026-04-17
+3a354df6-50db-4bf6-ba83-796039e5c4d7,"CHENNA","Uncategorized",kg,7.50,false,2026-04-17
+71a5d379-890f-4ff4-98d2-9cfa77faf068,"PACHAI      PAYYURU","Uncategorized",kg,5.00,false,2026-04-17
+4772471a-33dd-4b06-9dd1-afbfcdfb4c6c,"THATTA      PAYYURU","Uncategorized",kg,0.00,false,2026-04-17
+49fe50b9-9a3c-49c8-aecd-afee677adcd4,"PACHAI      KADALAI","Uncategorized",kg,0.00,false,2026-04-17
+0af91b21-fdbd-454d-8f8a-f526a1e97331,"POTTU KADALAI","Uncategorized",kg,10.00,false,2026-04-17
+35b04bad-9f90-4d3b-8ded-6b836caa7ad4,"VARUTHA    KADALAI","Uncategorized",kg,0.60,false,2026-04-17
+1c2beb3f-3089-4685-9921-1537bfe8d533,"THALIPPU      ULLUNDHU","Uncategorized",kg,0.00,false,2026-04-17
+6c202996-2a3d-44fc-99b2-5f53467c856e,"URUTTU      ULLUNDHU","Uncategorized",kg,39.00,false,2026-04-17
+765a4683-7b00-4bff-a659-5a7994f60f3c,"VELLAI       RAVA","Uncategorized",kg,0.00,false,2026-04-17
+3c531b88-c803-45b5-ba15-9432166c567f,"SAMABA      RAVA","Uncategorized",kg,29.00,false,2026-04-17
+cf9b426b-2be3-4663-aa8f-276f49149be4,"SAMIYA","Uncategorized",kg,4.00,false,2026-04-17
+4ea56fa1-9b66-4e0b-acf6-7f91e3c0da48,"IDLI                 RICE","Uncategorized",kg,50.00,false,2026-04-17
+08ff6b0e-4cb1-48cd-a932-6dcc57e668a7,"SS                   RICE","Uncategorized",kg,45.00,false,2026-04-17
+c68992b1-02c2-498e-80f2-920543cc7968,"RAW               RICE","Uncategorized",kg,0.00,false,2026-04-17
+aff71dc4-6a53-4cd0-9972-75c6c7e65d63,"BIRYANI         RICE","Uncategorized",kg,11.00,false,2026-04-17
+04a130a5-5896-4531-8c91-0ec2c5590f9f,"BIRYANI         RICE  KP","Uncategorized",kg,100.00,false,2026-04-17
+072ed259-0f4d-4cf5-9155-a80bdea40172,"PACHAI         RICE","Uncategorized",kg,16.00,false,2026-04-17
+d9bbbc74-20d1-4e55-9168-92ff5b7fa864,"JAVVU ARUSE","Uncategorized",kg,2.00,false,2026-04-17
+a03124f9-2172-47e9-90b9-fae278fb745d,"BASMATHI RICE","Uncategorized",kg,1.00,false,2026-04-17
+10d51d27-dc85-4c17-92f6-474c23a7f2ac,"PAYASA RAVAI WHEET","Uncategorized",kg,3.00,false,2026-04-17
+255c4dae-f80e-4565-a52f-5a986c36628c,"BAY LEAF","Uncategorized",kg,0.90,false,2026-04-17
+6b900f53-11ba-4c30-830d-fa25804071ed,"BLACK PEPPER CORN","Uncategorized",kg,5.75,false,2026-04-17
+4ddba2cb-2efd-4ead-8ecc-135a9e545d9c,"BLACK PEPPER POWDER","Uncategorized",kg,0.00,false,2026-04-17
+701a2f2a-ea5a-49d1-8378-f4a02693dc2f,"PATTAI                            (CINNAMON)","Uncategorized",kg,1.00,false,2026-04-17
+daf53037-10a1-43ef-a3c4-63c48369d26c,"KIRAMBU                              (CLOVES)","Uncategorized",kg,2.22,false,2026-04-17
+403e4977-d465-45d7-a5b3-31f64da5324d,"ELLAKAI                                  (ELACHI)","Uncategorized",kg,0.85,false,2026-04-17
+a66d8ffb-33f1-4a17-8b6a-af1c8f5137a3,"SOMBU                                 (FENNEL)","Uncategorized",kg,2.00,false,2026-04-17
+866486f8-161c-4da9-af31-cbc44d898d7f,"SEERAGAM       (JEERA/ CUMIN SEEDS)","Uncategorized",kg,6.00,false,2026-04-17
+3c984bb0-76ae-4bcb-aeba-8d67a5a14610,"KASA KASA","Uncategorized",kg,0.50,false,2026-04-17
+949506f7-2942-4ffa-aab4-5615ee3776d3,"PULLI                                 (TAMARIND)","Uncategorized",kg,12.50,false,2026-04-17
+033345d6-19e8-4bbe-924c-7df710492bd7,"RAW MALLI                       (CORIANDER)","Uncategorized",kg,2.00,false,2026-04-17
+98cf6c0e-9d2b-4ce4-9e2c-0165998f12e6,"VENDHAYAM        (FENUGREEK SEEDS)","Uncategorized",kg,7.20,false,2026-04-17
+a7113346-db98-49d2-8a6a-7bc68c988b6c,"KADUGU                    (MUSTARD SEED)","Uncategorized",kg,3.30,false,2026-04-17
+a658642a-38f0-488c-a505-6dd1ee7d8039,"RED CHILLI         - LONG","Uncategorized",kg,2.00,false,2026-04-17
+7bc58122-08f1-462d-bc5c-3df6d3640c5d,"RED CHILLI         - ROUND","Uncategorized",kg,2.00,false,2026-04-17
+93eed2eb-a0ba-4848-8ea2-3bf2f98f7a78,"TURMERIC             POWDER","Uncategorized",kg,3.50,false,2026-04-17
+b3b8ddb2-8eb4-47d1-9993-76b312885768,"CURRY  MASALA     POWDER","Uncategorized",kg,1.00,false,2026-04-17
+dc4600a2-c27a-4468-8d4d-07e7029024e7,"MALLI                   POWDER","Uncategorized",kg,10.50,false,2026-04-17
+9d65e7c9-287c-4b7a-8bf7-d3c2980fc82c,"SAMBAR MASALA      POWDER","Uncategorized",kg,18.50,false,2026-04-17
+6508cd1a-49a4-4378-959a-91327c6178c4,"KASHMIRI CHILLI       POWDER","Uncategorized",kg,0.00,false,2026-04-17
+3bd453bb-a87b-4b91-b344-03fc93c1ddaf,"CHILLY     MASALA     POWDER","Uncategorized",kg,9.00,false,2026-04-17
+a1a1dcf4-01e6-43b1-89e3-97023ab060f4,"MUTTON MASALA     POWDER","Uncategorized",kg,2.00,false,2026-04-17
+21a4f71e-a2af-460a-a437-df61bb57b187,"CHICKEN MASALA    POWDER","Uncategorized",kg,1.70,false,2026-04-17
+9dacea88-3573-4d36-b636-65a92dbfc9fd,"GARAM MASALA       POWDER","Uncategorized",kg,1.50,false,2026-04-17
+50b1ec6d-4487-471b-984a-421304fb9d78,"ASAFOETIDA         POWDER (LG)","Uncategorized",kg,0.65,false,2026-04-17
+442f1167-8533-4339-bb15-985b6f620bb2,"ASAFOETIDA        CAKE     (LG)","Uncategorized",kg,0.40,false,2026-04-17
+f5ad8041-2001-4896-b933-cb3eb1d54839,"IDLI PODI","Uncategorized",kg,2.60,false,2026-04-17
+11a66f2b-ccaf-43de-b20d-a79ebb8cceea,"SUNDAI  VATHAL","Uncategorized",kg,1.70,false,2026-04-17
+c79a7ee9-3d91-4cb7-9240-b737a2e5ed56,"CASHEW NUT (THOOL)","Uncategorized",kg,5.00,false,2026-04-17
+3eb7d858-e08f-4275-a23c-ca6758637b6d,"KASTHURI METHI","Uncategorized",kg,0.50,false,2026-04-17
+f75e9e4c-cccb-4ca5-9961-a827de46a686,"KALPASI","Uncategorized",kg,0.15,false,2026-04-17
+33570b12-03a9-4e55-9a2f-15eed1f17114,"ANNACHI POO","Uncategorized",kg,0.25,false,2026-04-17
+8ced3638-2f86-44c8-80fa-d03e35f5dd6d,"DRY GRAPES","Uncategorized",kg,0.00,false,2026-04-17
+546a287f-fb29-4349-a04b-906c1989ec89,"PHENOYL (700 ML)","Uncategorized",kg,17.00,false,2026-04-17
+ce8fedb8-a8fc-4b94-b0bf-f495ce463b6b,"SCRUBBER - DISHWASH","Uncategorized",kg,10.00,false,2026-04-17
+3cd71530-7097-4647-9bbb-3c4a600f8db0,"BUTTER","Uncategorized",kg,170.00,false,2026-04-17
+98c84e06-6bdc-43e7-b2d6-165a49dedd83,"CURD","Uncategorized",kg,62.00,false,2026-04-17
+ed02fae1-7c25-4a25-b524-d266a332feea,"MILK","Uncategorized",kg,58.00,false,2026-04-17
+75c82b84-7433-4be4-8fc6-2b0f172fd4bb,"CREAM","Uncategorized",kg,170.00,false,2026-04-17
+bcc6dace-db50-419d-9f5b-629f47a44e17,"PANNER","Uncategorized",kg,330.00,false,2026-04-17
+02000769-23c7-4ae3-9df8-49013e6fc697,"BREAD","Uncategorized",kg,100.00,false,2026-04-17
+17dee3e0-8107-48ee-a5ae-bcc68caa11a4,"CASHEW NUT (1/4) OR (1/2)","Uncategorized",kg,460.00,false,2026-04-17
+30d61ded-0c87-4ac4-b7ac-4c0bebf1fc2e,"CHICKEN - BONELESS","Uncategorized",kg,270.00,false,2026-04-17
+d56daa2e-b5a6-40d2-b881-d29838a3bc49,"CHICKEN - JANATHA","Uncategorized",kg,55.00,false,2026-04-17
+65ea3a3a-668a-419d-a60a-7e6a80900416,"CHICKEN - TRIMMING","Uncategorized",kg,190.00,false,2026-04-17
+197bd94d-afe0-48af-aa2a-38e58a4b5bcb,"CHICKEN - WHOLE BIRD (SKINLESS)","Uncategorized",kg,140.00,false,2026-04-17
+63288630-2633-4b00-9e88-b9273ef42e9a,"MUTTON - BONELESS","Uncategorized",kg,0.00,false,2026-04-17
+e9ae650c-8f45-4c91-b4cd-2caacf0de2b2,"MUTTON - FAT","Uncategorized",kg,330.00,false,2026-04-17
+e6f39f1f-9809-4760-8445-0f732e3d3b28,"EGG","Uncategorized",kg,5.10,false,2026-04-17
+c7384b07-3c0d-47da-b852-58c976caabb1,"PRAWNS WASHED","Uncategorized",kg,450.00,false,2026-04-17
+a280f137-96c4-47dc-96e0-7e8d0f7c255d,"CRAB BONELESS","Uncategorized",kg,480.00,false,2026-04-17
+7b03c1d7-a833-4021-a5e0-181da4fec152,"MUTTON BONELESS","Uncategorized",kg,830.00,false,2026-04-17
+87f35f22-3832-4912-9d2e-b1c78646e826,"FISH","Uncategorized",kg,200.00,false,2026-04-17
+71ea870f-772c-478b-9fdf-d345fa37f4be,"GINGER PASTE","Uncategorized",kg,50.00,false,2026-04-17
+4d2d88be-0645-4e04-9fa6-6f3afae22717,"GARLIC PASTE","Uncategorized",kg,50.00,false,2026-04-17
+efba0c66-4bec-4968-9474-e18edd471852,"IDLY BATTER","Uncategorized",kg,30.00,false,2026-04-17
+2c40698d-9fc8-463e-a566-fc113de18e63,"PICKLE (MANGO THOKKU- 777 BRAND)","Uncategorized",kg,50.00,false,2026-04-17
+5accc617-04ef-40f0-a2e3-45e9f9f31114,"TAMARIND (PULI)","Uncategorized",kg,125.00,false,2026-04-17
+5ad0f49a-742d-49ea-8ea3-fbcb70992be0,"TEA POWDER","Uncategorized",kg,370.00,false,2026-04-17
+d836dab8-50d8-40a4-b195-80b40387716c,"REFIND OIL","Uncategorized",kg,162.00,false,2026-04-17
+cee81f25-2ae2-4b33-acbd-d41cae4e02f2,"DRINKING WATER CAN (20 LTRS)","Uncategorized",kg,20.00,false,2026-04-17
+6b421e54-ed45-4aa8-b5fa-b500b1e2a31f,"VINEGAR (1 LTR)","Uncategorized",kg,16.00,false,2026-04-17
+e1b023ef-82bf-4fa3-b6e2-f9ea89ce08a9,"COCONU OIL","Uncategorized",kg,230.00,false,2026-04-17
+de66df5b-ec8f-42ec-95ff-a3540c53049d,"GINGELLY OIL","Uncategorized",kg,250.00,false,2026-04-17
+09b65128-7422-4bcd-95b2-8e0c45c2a17b,"PEANUT OIL","Uncategorized",kg,200.00,false,2026-04-17
+1d6dd91d-185d-4798-a3b5-3af6b69b7565,"BASMATI RICE","Uncategorized",kg,102.00,false,2026-04-17
+87538d0f-b321-4c5b-996f-04b4b97ff001,"BENGAL GRAM DHAL (KADALAI PARUPPU)","Uncategorized",kg,77.00,false,2026-04-17
+c13703b7-f6ac-416e-b938-96d60746d4fa,"BOILED RICE","Uncategorized",kg,38.00,false,2026-04-17
+ee6b5e8a-700e-464d-9c0e-1e7a34de6b2c,"CORN FLOUR","Uncategorized",kg,19.64,false,2026-04-17
+9845d15f-964d-4825-9bd8-cb0623384906,"FLAT RICE - THICK (AVAL - GETTI)","Uncategorized",kg,54.00,false,2026-04-17
+f5b60fbc-51ba-41ac-9980-7bc8991055ea,"MAIDA (REFINED FLOUR)","Uncategorized",kg,38.00,false,2026-04-17
+bbb12a4b-05c3-4fb0-82a7-2117d87d4228,"MOONG DAAL (PAASI PARUPPU)","Uncategorized",kg,102.00,false,2026-04-17
+62f3a529-cefe-4048-8739-8dc004f236f4,"RICE - SEERAGASAMBA","Uncategorized",kg,92.00,false,2026-04-17
+8b010918-c70a-47b5-a19c-54cf4cbfdcb1,"RAWA (SOOJI)","Uncategorized",kg,43.00,false,2026-04-17
+43dc265e-1870-4b86-92c9-9d9f6d438c71,"TOOR DHAL (THUVARAM PARUPPU)","Uncategorized",kg,100.00,false,2026-04-17
+3a4462d0-c941-4bd5-8e74-9e7a21bb0ca3,"URAD DHAL (ULUTHAM PARUPPU)","Uncategorized",kg,125.00,false,2026-04-17
+0dfcd68b-08df-44c7-af87-1ed59843151d,"VERMICILI (SEMIYA) - SAVORITE","Uncategorized",kg,72.00,false,2026-04-17
+3c36f4dc-6a37-4740-b8e2-82393709682e,"WHEAT FLOUR (ATTA)","Uncategorized",kg,36.00,false,2026-04-17
+20ca8057-081a-423d-95e5-0e8d7e2caf55,"WHITE CHANNA","Uncategorized",kg,80.00,false,2026-04-17
+8ae6b339-a077-496d-8620-f6adc5bedef7,"RICE FLOUR","Uncategorized",kg,40.00,false,2026-04-17
+1757b9d9-cb88-4208-94b7-86a2f08cdc82,"BESAN FLOUR","Uncategorized",kg,80.00,false,2026-04-17
+7727268e-623e-4e80-97e4-62de0ecb83bd,"COCONUT POWDER (DEOILED)","Uncategorized",kg,30.00,false,2026-04-17
+8f7092c8-2c00-4697-a8de-b2d0c4ed4964,"VADAI PARUPPU","Uncategorized",kg,104.00,false,2026-04-17
+c2499e73-8df0-4b3e-b535-a461bec92576,"CARDAMOM (ELACHI)","Uncategorized",kg,1750.00,false,2026-04-17
+51622d4e-9740-47fc-a6e6-f870357dd44c,"CHANNA MASALA","Uncategorized",kg,514.30,false,2026-04-17
+3acad3ba-01e5-4205-a334-f2f5c4cd24ae,"CHICKEN MASALA (SHAKTHI)","Uncategorized",kg,360.00,false,2026-04-17
+2185a557-1e6e-4e47-ab08-585876a769e6,"CHILLI POWDER (SHAKTHI)","Uncategorized",kg,180.00,false,2026-04-17
+edb73413-7268-49f5-90d3-b0d5c6188d84,"CINNAMON (PATTAI)","Uncategorized",kg,260.00,false,2026-04-17
+37f27f49-310f-4b69-aa99-4e5aa8dc9657,"CLOVES (KIRAMBU)","Uncategorized",kg,620.00,false,2026-04-17
+742887c5-52eb-4bb9-b6d5-b9c50ea5e3e9,"CORIANDER POWDER (DHAINYA POWDER)","Uncategorized",kg,180.00,false,2026-04-17
+c841fc29-4ca8-4aa1-822e-7bc1c217bcc3,"CORIANDER SEEDS-WHOLE (DHANIYA)","Uncategorized",kg,90.00,false,2026-04-17
+360563da-7ee7-464b-a5c0-75a25808d6bb,"CUMIN SEEDS (JEERA)","Uncategorized",kg,240.00,false,2026-04-17
+a3f25d89-51ae-4d1c-92fc-01cf70131c8f,"FENNEL (SOMBU)","Uncategorized",kg,200.00,false,2026-04-17
+265db506-aa37-464c-80eb-89c9180e9e9f,"FENUGREEK SEEDS (VENDHAYAM)","Uncategorized",kg,57.14,false,2026-04-17
+dc7b2f12-421a-4656-8e69-485efa1987d5,"FRIED GRAM DHAL (UDACHAKADALAI)","Uncategorized",kg,80.00,false,2026-04-17
+5a57f012-ea16-4011-a79e-6e1d57fcbfe4,"GARAM MASALA (EVEREST)","Uncategorized",kg,400.00,false,2026-04-17
+8001d4ce-2b84-44eb-a528-148018da743f,"GROUNDNUT","Uncategorized",kg,125.00,false,2026-04-17
+d23ea9ff-344b-499a-ab77-91c1abaaec9f,"MUSTARD SEED","Uncategorized",kg,72.00,false,2026-04-17
+018bbecb-8ead-4cf3-b543-abb8761aa456,"RED CHILLI - LONG","Uncategorized",kg,250.00,false,2026-04-17
+a1d3236e-3f87-4c80-b914-cea74a459daf,"RED CHILLI - ROUND","Uncategorized",kg,210.00,false,2026-04-17
+516ac2bf-ab1c-40ec-8d02-7434d5e079bf,"SAMBAR MASALA (SHAKTHI)","Uncategorized",kg,250.00,false,2026-04-17
+260799bf-96cc-4c4e-9925-c5d8c789145e,"TURMERIC POWDER","Uncategorized",kg,100.00,false,2026-04-17
+eedae128-d0aa-4255-be32-f75f40dc9dca,"WHITE PEPPER POWDER","Uncategorized",kg,70.00,false,2026-04-17
+8055176b-9e70-42ca-9c7c-4c124f816e5d,"KOLAPASI MASALA POWDER","Uncategorized",kg,480.00,false,2026-04-17
+37d2c5c4-1074-4167-a11a-759e29c34899,"KEEMA MASALA POWDER","Uncategorized",kg,450.00,false,2026-04-17
+4b411328-563e-4596-8cbe-57e9402eda9a,"CHUKKA MASALA POWDER","Uncategorized",kg,600.00,false,2026-04-17
+f35740e3-b702-4921-8216-ce8bad12c334,"MUTTON VARUVAL POWDER","Uncategorized",kg,550.00,false,2026-04-17
+597d0acf-4bc8-432c-804a-b1f4d4bbcc21,"PRAWN MASALA POWDER","Uncategorized",kg,550.00,false,2026-04-17
+af26ceb5-8c82-4b37-bbdd-d05979bd4d64,"GARAM MASALA POWDER","Uncategorized",kg,850.00,false,2026-04-17
+d309b620-73f2-4895-9caf-e3ad53de40aa,"KADAI MASALA","Uncategorized",kg,79.00,false,2026-04-17
+330e62ff-248e-44f1-977b-09a0389e1202,"KASHMIRI CHILLI","Uncategorized",kg,550.00,false,2026-04-17
+acf4911d-504e-4975-9138-5b0d39f63578,"ASAFOETIDA POWDER (LG)","Uncategorized",kg,55.00,false,2026-04-17
+f69f0880-f77a-454c-8164-0b5a7c72a15d,"GREEN CHICKEN MASALA","Uncategorized",kg,550.00,false,2026-04-17
+8bd75e75-e43e-4c1e-afec-98c890fa47ae,"BIRIYANI MASALA POWDER","Uncategorized",kg,600.00,false,2026-04-17
+5bba1a93-5440-48b6-a8a9-d5553e938b59,"CHANGEZI MASALA POWDER","Uncategorized",kg,450.00,false,2026-04-17
+b718aea1-0330-4bf5-a76b-4f41c6548052,"KASOORI METHI","Uncategorized",kg,1000.00,false,2026-04-17
+ca6e5cc9-bab5-4edd-b508-a661a1a19dfa,"CINNAMON (CEYLON)","Uncategorized",kg,1350.00,false,2026-04-17
+eef34285-c67d-448d-bcdf-5ed96279ec93,"EILACHI","Uncategorized",kg,1900.00,false,2026-04-17
+e4c7e06b-77f5-4bb0-8445-125865c9629d,"LPG CYLINDER","Uncategorized",kg,1250.00,false,2026-04-17
+b45b4fc1-810e-4569-8747-241b030af627,"CORINDER LEAVES","Uncategorized",kg,90.00,false,2026-04-17
+88a69517-e78e-42a7-bf04-1a225f90babe,"BEANS FRENCH","Uncategorized",kg,95.00,false,2026-04-17
+db1d2ea7-d36f-4a5b-a52b-09cdff3a5861,"BRINJAL","Uncategorized",kg,25.00,false,2026-04-17
+9490deff-84ae-4887-a3c3-d5568c65bd58,"CABBAGE","Uncategorized",kg,26.00,false,2026-04-17
+1d24a730-18d1-45e7-9a0c-43c189356a15,"CAPSICUM GREEN","Uncategorized",kg,58.00,false,2026-04-17
+86c950cf-9134-4e68-b43f-7b1d18dbe458,"CARROT","Uncategorized",kg,38.00,false,2026-04-17
+b8c50f3a-1a50-47fe-8291-8f6df4ded468,"COCONUT","Uncategorized",kg,100.00,false,2026-04-17
+7d6507d7-f345-4f5a-bc0c-2e84ee40a58a,"CUCUMBER","Uncategorized",kg,35.00,false,2026-04-17
+e5b938a8-27a8-430b-a702-568b455252c0,"CURRY LEAVES","Uncategorized",kg,50.00,false,2026-04-17
+b3f094d9-5004-4f29-93bb-b4b6dd64a544,"GARLIC","Uncategorized",kg,130.00,false,2026-04-17
+3447b421-fe0e-4158-9575-34d575d764e7,"GINGER FRESH","Uncategorized",kg,100.00,false,2026-04-17
+d278b88d-8e66-4f38-85a6-b90f6196d36e,"GREEN CHILLI","Uncategorized",kg,55.00,false,2026-04-17
+ce2ca1d8-e270-45ec-8e07-d55d4b509540,"LEMON","Uncategorized",kg,3.00,false,2026-04-17
+0fc62520-3164-4e0c-b359-758b545b204b,"MINT LEAVES","Uncategorized",kg,75.00,false,2026-04-17
+ddd45fd4-8e8f-4159-821b-782356c4e3ce,"ONIONS","Uncategorized",kg,60.00,false,2026-04-17
+b37ff171-cff8-4fbf-b7a1-fed8eee0c201,"POTATO","Uncategorized",kg,22.00,false,2026-04-17
+2a7f4660-45f4-4359-ab1a-7fe97440451e,"SMALL ONIONS","Uncategorized",kg,150.00,false,2026-04-17
+93c4e477-0161-48e0-b343-245e25384c4d,"TOMATO COUNTRY","Uncategorized",kg,30.00,false,2026-04-17
+c64762cb-5ed8-4cd5-ba79-1a8a8ca3780c,"CAUIFLOWER","Uncategorized",kg,35.00,false,2026-04-17
+ce0411ec-ee37-49a2-aa42-94bec86c8d26,"COPRA","Uncategorized",kg,100.00,false,2026-04-17
+d23795fa-b0bc-456f-afd7-f6b4ebea1089,"GARLIC DEHYRDATED","Uncategorized",kg,120.00,false,2026-04-17
+42700c16-a549-44b5-8212-6b61b4ba8713,"PINEAPPLE","Uncategorized",kg,35.00,false,2026-04-17
+d9da159f-6e69-4be2-85d1-d9b7f4d258ed,"STOCK WATER","Uncategorized",kg,15.00,false,2026-04-17
+1c55af80-7f4a-4382-a4fb-85df0c81bcfe,"CURRY LEAF","Uncategorized",kg,60.00,false,2026-04-17
+f718e228-b93d-4188-a498-33c5ccb1131b,"MALLI","Uncategorized",kg,60.00,false,2026-04-17
+b81a6bab-e560-4bfd-9493-0a9224e9767e,"PULI","Uncategorized",kg,200.00,false,2026-04-17
+0bc25377-3a28-4e76-9c09-7f76eae38f17,"LUNCH SAMBAR","Uncategorized",kg,0.00,false,2026-04-17
+4bcc636a-0097-4414-b067-f3f826edcca9,"TOMATO RED","Uncategorized",kg,0.00,false,2026-04-17
+0de7e5cf-a438-4973-b0de-8496eb309ff0,"ONION SMALL","Uncategorized",kg,0.00,false,2026-04-17
+01d4eba4-54ce-40d6-9d21-922db1885fa8,"ONION BIG","Uncategorized",kg,0.00,false,2026-04-17
+5d96c046-411c-4ff8-9489-7c86e4193777,"GREEN CHILLY","Uncategorized",kg,0.00,false,2026-04-17
+dbbb69ef-6993-4dea-9ca7-461e217bf54e,"DRUM STICK","Uncategorized",kg,0.00,false,2026-04-17
+f4d0a100-951f-48ec-817c-46294afec0df,"OIL","Uncategorized",kg,0.00,false,2026-04-17
+2f4ddbf6-5a2f-4b15-a150-1f05a758745f,"MUSTARD","Uncategorized",kg,0.00,false,2026-04-17
+f27b2d24-073b-4722-85a4-b99f4bd364dc,"CUMIN SEEDS","Uncategorized",kg,0.00,false,2026-04-17
+bbf280ad-c5ae-4ae0-b989-3349f66b2e69,"URAD DHAL","Uncategorized",kg,0.00,false,2026-04-17
+02704443-fc06-4544-8d74-ce52154f26c6,"RED CHILLY","Uncategorized",kg,0.00,false,2026-04-17
+181d8e7e-7f94-4fdb-bc0f-e8f0a0219b9b,"CHILLY POWDER","Uncategorized",kg,0.00,false,2026-04-17
+a186e424-8df2-41dd-b0b1-ae45df6fa0fd,"MALLI POWDER","Uncategorized",kg,0.00,false,2026-04-17
+e42e2905-61a5-4032-8fd0-2558f5e1540c,"SAMBAR POWDER","Uncategorized",kg,0.00,false,2026-04-17
+3cc9c37a-5e26-47ab-bb18-d3136c719f46,"L.G    POWDER","Uncategorized",kg,0.00,false,2026-04-17
+89f1eed5-1983-4033-851f-34b5d1857ec7,"TOOR DHAL","Uncategorized",kg,0.00,false,2026-04-17
+68930663-ec68-4f69-96b5-06d4719b0b84,"MALLI LEAF","Uncategorized",kg,0.00,false,2026-04-17
+4c15844f-841f-4287-b1dd-ebc9304d735f,"RASAM","Uncategorized",kg,0.00,false,2026-04-17
+46c41e7c-e9d3-4ee5-9d9a-f12512f8cbc2,"KARUVAPILAI","Uncategorized",kg,0.00,false,2026-04-17
+2a998fa3-ceb7-46e9-9ab4-5dd24c9f6874,"FENUGREEK","Uncategorized",kg,0.00,false,2026-04-17
+7e108e08-5a04-437c-8829-c1210efa1049,"PEPPER","Uncategorized",kg,0.00,false,2026-04-17
+8b0e692e-5c3a-4d4c-8d05-3b58a1b471e0,"L.G","Uncategorized",kg,0.00,false,2026-04-17
+86fdfc17-8c3e-4e70-9f42-b61e4b5c02bb,"MALLI LEAFS","Uncategorized",kg,0.00,false,2026-04-17
+e8d04a92-4721-4f4b-81cc-17af752a5cb1,"COCONUT OIL","Uncategorized",kg,0.00,false,2026-04-17
+f15190e8-9717-4563-baaa-ecd542f7b6fe,"PASI PARRUPU","Uncategorized",kg,0.00,false,2026-04-17
+b4174458-d9f2-4a3f-9188-5d31e5d0b23e,"BENGAL GRAM DHAL","Uncategorized",kg,0.00,false,2026-04-17
+7aa152a7-d391-4ad9-9e61-27826f0c9de5,"ONION","Uncategorized",kg,0.00,false,2026-04-17
+17d2e698-6dbd-4db2-b1d5-4fed2f4a3e75,"PAASI PARUPPU","Uncategorized",kg,0.00,false,2026-04-17
+759b55e9-c39d-48b1-b61f-8200ca82fb1e,"TURMERIC","Uncategorized",kg,0.00,false,2026-04-17
+f36d7dc7-bf2a-4223-b28f-da53f70f113d,"MALLI LEAVES","Uncategorized",kg,0.00,false,2026-04-17
+6a13a6fe-ed45-4bb1-9be2-440246ea9ed4,"PULI KUZHAMBU","Uncategorized",kg,0.00,false,2026-04-17
+455fee56-b854-4541-9e7e-77043b4210d2,"GREE CHILLY","Uncategorized",kg,0.00,false,2026-04-17
+207da3ad-e325-4897-b8ff-b7c57b04cc2c,"GINGILLY OIL","Uncategorized",kg,0.00,false,2026-04-17
+0e83a774-3088-4ed6-aeb4-89c58e22c002,"VANDHAYAM","Uncategorized",kg,0.00,false,2026-04-17
+f6a8c715-7863-4ea3-9658-7e852be4ee4b,"COCONUT (GRINDED)","Uncategorized",kg,0.00,false,2026-04-17
+2884bad0-04b2-4591-897b-2dd531399070,"ANI SEEDS","Uncategorized",kg,0.00,false,2026-04-17
+3c7ec908-7e23-4ee9-9f77-896ebab5fee7,"CASHEW  NUTS","Uncategorized",kg,0.00,false,2026-04-17
+8122a8b4-b295-4c2c-b975-4188a9a04fd6,"MOOR KUZHABU","Uncategorized",kg,0.00,false,2026-04-17
+3ce2eec4-d812-4996-94a2-ba167450e4d7,"CASHEW NUT","Uncategorized",kg,0.00,false,2026-04-17
+8508bbb4-076e-432e-89a7-631b0cb6576e,"VELLAI PUSANNI","Uncategorized",kg,0.00,false,2026-04-17
+588505ea-e8e8-440d-a0fa-7472ea1485e5,"CUTLET","Uncategorized",kg,0.00,false,2026-04-17
+96f51e4d-f231-4ea8-bf99-08eed4e76014,"ELACHI","Uncategorized",kg,0.00,false,2026-04-17
+479aef3c-4756-4c51-84fc-9b8afadd72a0,"GINGER GARLIC PASTE","Uncategorized",kg,0.00,false,2026-04-17
+1a549918-ef98-4722-bf4a-4d72309bb0e2,"CHICKEN OR MUTTON MASALA","Uncategorized",kg,0.00,false,2026-04-17
+856c49c6-47bf-477d-ad37-01f1453e4946,"PORIYAL","Uncategorized",kg,0.00,false,2026-04-17
+45777f9d-3909-413d-b0ef-4bf26f0aa97d,"COCONUT GRINDED","Uncategorized",kg,0.00,false,2026-04-17
+d69a24d3-3d12-4d41-a26c-683bc56f2ce2,"L.G POWDER","Uncategorized",kg,0.00,false,2026-04-17
+d768d8dc-d3bd-497d-a2f5-6af5be99e27d,"VEGETABLES","Uncategorized",kg,0.00,false,2026-04-17
+8ff492d9-ea8c-4cb2-bdf7-0fdc0ad54fbf,"KOOTU","Uncategorized",kg,0.00,false,2026-04-17
+7e46cbc4-c92c-44e9-a7d8-70bcbbb80fb7,"PASI PARUPPU","Uncategorized",kg,0.00,false,2026-04-17
+f616faf2-fb87-4933-833e-398d3214adf4,"KARA CURRY","Uncategorized",kg,0.00,false,2026-04-17
+43348161-b1db-4168-8071-f1364a284334,"PEANUT","Uncategorized",kg,0.00,false,2026-04-17
+a6729136-4fb1-4a91-a7b0-fed15935495b,"CHICKEN AND MUTTON MASALA","Uncategorized",kg,0.00,false,2026-04-17
+7479a2e3-952e-488f-85ed-08978ef1b986,"MALI LEAVES","Uncategorized",kg,0.00,false,2026-04-17
+d2a49841-de66-4be8-befb-31c1d0dba076,"PARUPPU VADAI","Uncategorized",kg,0.00,false,2026-04-17
+c4c4fb41-86c0-48d1-bfc5-ddc00555ae8f,"RICE FLOOR","Uncategorized",kg,0.00,false,2026-04-17
+7ed0f60f-19f2-456e-b554-694d23a35eef,"KEERAI","Uncategorized",kg,0.00,false,2026-04-17
+754a62f5-0ed7-418e-85ef-fc6952b94b8d,"GINGER","Uncategorized",kg,0.00,false,2026-04-17
+7c5cb27c-2d61-4955-bd7f-49171535af84,"PAYASAM","Uncategorized",kg,0.00,false,2026-04-17
+c46ba00e-f2ee-4da0-bdf0-8f9ab3aac535,"PARUPPU","Uncategorized",kg,0.00,false,2026-04-17
+66d9b7b0-cc0b-45ce-a6f9-f352981525b6,"TIFFEN SAMBAR","Uncategorized",kg,0.00,false,2026-04-17
+c2ac4daa-2732-4e2f-aae6-8cb21ce22d5d,"UPMA","Uncategorized",kg,0.00,false,2026-04-17
+ae710ba6-9208-4bdb-9494-459c56d6f658,"SAMBA RAVA","Uncategorized",kg,0.00,false,2026-04-17
+8444669f-dad8-441f-81a0-c546c0404311,"PONGAL","Uncategorized",kg,0.00,false,2026-04-17
+b5a7f696-de89-4dfe-bece-dd8847e0c071,"CASHEW NUTS","Uncategorized",kg,0.00,false,2026-04-17
+634218a4-5100-4366-a648-7c9f2c966251,"RICE","Uncategorized",kg,0.00,false,2026-04-17
+9b59611b-7015-421b-8386-4e745256e097,"RAVA KICHADI","Uncategorized",kg,0.00,false,2026-04-17
+e1b18f71-7071-4dbd-a99f-c50916214a98,"WHITE RAVA","Uncategorized",kg,0.00,false,2026-04-17
+47510d09-5be8-439e-bdbe-37b64f83f45c,"POORI MASALA","Uncategorized",kg,0.00,false,2026-04-17
+b2d9e371-51d5-4c39-a950-a0823b4ac46e,"ULLUNDHU VADAI","Uncategorized",kg,0.00,false,2026-04-17
+caf45e95-9b64-4a61-af4d-fc2dab81cec5,"CURD RICE","Uncategorized",kg,0.00,false,2026-04-17
+50f9fdec-5e3d-49a3-be2f-1dc14673c419,"VEG BIRYANI","Uncategorized",kg,0.00,false,2026-04-17
+68b6e668-e6ec-40fc-832e-3ff5f0380126,"PATTAI","Uncategorized",kg,0.00,false,2026-04-17
+777224c5-49b6-4a52-8159-d6a730dd0ded,"CLOVES","Uncategorized",kg,0.00,false,2026-04-17
+538b5804-dc84-4bb4-8b5c-583dde0fe6a4,"BIRYANI RICE","Uncategorized",kg,0.00,false,2026-04-17
+29de92ba-6255-49ea-98ce-c5f7ff3a4a09,"CHICKEN OR MUTTON BIRYANI","Uncategorized",kg,0.00,false,2026-04-17
+8be2fa3d-d552-4bc6-98d5-914cfe201872,"MALLI   POWDER","Uncategorized",kg,0.00,false,2026-04-17
+d28f1687-4eab-4145-b46e-1b1d5dc4cd42,"MUTTON OR CHICKEN MASALA","Uncategorized",kg,0.00,false,2026-04-17
+a3108dd9-3f15-4e44-9246-9f0af35d91b0,"GHEE RICE","Uncategorized",kg,0.00,false,2026-04-17
+870cc812-1997-4eee-b388-b89c623276ad,"KADALAI CURRY","Uncategorized",kg,0.00,false,2026-04-17
+bd7c195c-fc4e-4b82-8746-fa5dd9b7b04a,"MALLI RAW","Uncategorized",kg,0.00,false,2026-04-17
+99da9248-2bbe-41d7-99c4-873728f4b833,"COCONUT (GRAINDED)","Uncategorized",kg,0.00,false,2026-04-17
+231f1006-9e9d-4445-aee5-6b7545673bfa,"CHICKEN OR MUTTON KULAMBHU","Uncategorized",kg,0.00,false,2026-04-17
+16582a58-acbb-40ef-bf41-bdb38968ca2a,"CURRY MASALA","Uncategorized",kg,0.00,false,2026-04-17
+7f4e34ba-20b5-4044-a944-2f4eac3b4039,"PANNER BUTTER MASALA","Uncategorized",kg,0.00,false,2026-04-17
+a9d3e362-39f8-4fd1-abc8-deeacaefd34a,"KASHMIRI CHILLY POWDER","Uncategorized",kg,0.00,false,2026-04-17
+69155bbc-ed7a-4d71-9a36-0ba47a768f51,"KAUSTHURI METHI","Uncategorized",kg,0.00,false,2026-04-17
+140ef443-e07e-4e43-8e3c-64defdcbbea1,"TOMATO SAUCE","Uncategorized",kg,0.00,false,2026-04-17
+f61198bd-f901-4759-aa6a-4da1ff9b03b8,"GARAM MASALA","Uncategorized",kg,0.00,false,2026-04-17
+60ccb5e6-fe5e-4ef4-877d-d9af5a46dc1a,"CAPSICUM","Uncategorized",kg,0.00,false,2026-04-17
+4aa1acb7-1d47-4f28-91de-897628969341,"KARA CHATNI","Uncategorized",kg,0.00,false,2026-04-17
+5ec74f91-bc2b-4d31-8b8a-75e48282336c,"TERMERIC POWDER","Uncategorized",kg,0.00,false,2026-04-17
+45973005-e09a-4bbf-8592-34cfb16a4d70,"TOMATO CHATNI","Uncategorized",kg,0.00,false,2026-04-17
+5bf88443-3198-43f9-b83b-cf05351fc2d2,"COCONUT CHATNI","Uncategorized",kg,0.00,false,2026-04-17
+019921e8-1352-456c-a70c-fbec27322fe3,"TEA","Uncategorized",kg,0.00,false,2026-04-17
+14f69ef2-e896-418f-9bc2-ee2637ec1b26,"SUKKU PAL","Uncategorized",kg,0.00,false,2026-04-17
+aa39d817-bb60-4e4e-8076-858433e7f058,"SUKKU POWDER","Uncategorized",kg,0.00,false,2026-04-17
+69e062b2-729e-45f8-879f-4dbe3979e9b0,"K CKN FRY","Uncategorized",kg,0.00,false,2026-04-17
+a73264d3-6fe1-4ee3-b33c-13ca9dba37a8,"GREEN CHILLIES (GRAMS)","Uncategorized",kg,0.00,false,2026-04-17
+ecf6e297-96e5-48c2-9df1-86c49fa23dfe,"MASALA POWDER","Uncategorized",kg,0.00,false,2026-04-17
+b80827e5-dcd1-4db7-b966-eb9e893396c6,"CHICKEN KDF","Uncategorized",kg,0.00,false,2026-04-17
+6e0ffa83-da7f-4369-85cf-bafed26a7d83,"REFINED OIL","Uncategorized",kg,0.00,false,2026-04-17
+0b00f1db-5dc5-4b7d-b107-8a5115f28871,"CURRY LEAVES PIECES","Uncategorized",kg,0.00,false,2026-04-17
+c6e0fb40-5edf-47a4-9854-41edd94fb1a6,"CRUSHED GARLIC","Uncategorized",kg,0.00,false,2026-04-17
+e93270f3-b639-4bad-b24c-29ad5806703c,"BIG ONIONS CHOPPED","Uncategorized",kg,0.00,false,2026-04-17
+9e407459-85dc-429f-b32b-da55608e423f,"NOW ADD MARINATE AND FRY","Uncategorized",kg,0.00,false,2026-04-17
+7d23d493-f9cd-42bf-9269-e8d17b8d47ea,"ADD COCONUT OIL","Uncategorized",kg,0.00,false,2026-04-17
+41df949e-92c1-4d0e-bf6e-0b377edc33aa,"YIELD","Uncategorized",kg,0.00,false,2026-04-17
+a2bf13b5-f99d-400a-88c5-1c1f7f723bfc,"COST PER GM","Uncategorized",kg,0.00,false,2026-04-17
+0a10f20d-76d6-4061-b300-e85fb0e59e06,"INGREDIENTS","Uncategorized",kg,0.00,false,2026-04-17
+d5454cc4-8148-4f69-97b7-45795802cbb7,"CINNAMON","Uncategorized",kg,0.00,false,2026-04-17
+1defe077-2c3f-4117-b404-31ba35e2998d,"ELAICHI","Uncategorized",kg,0.00,false,2026-04-17
+80eed828-6cb5-4536-921b-9a77ef2c765c,"ONION PEELED","Uncategorized",kg,0.00,false,2026-04-17
+8b0a8260-278e-40ec-b4be-c35ef00a2732,"CORRIANDER POWDER","Uncategorized",kg,0.00,false,2026-04-17
+9f0c7348-251e-4679-89ea-15dcc7e191f0,"CHILLI POWDER","Uncategorized",kg,0.00,false,2026-04-17
+8794fb55-cdb3-46ab-b174-7b9aaa6eb700,"CKN MASALA POWDER","Uncategorized",kg,0.00,false,2026-04-17
+2d6b9a4f-ffdc-4c3e-b41e-af7ebbc0e85a,"KASHMIRI CHILLIW POWDER","Uncategorized",kg,0.00,false,2026-04-17
+0fbed7d3-2cbc-4343-8ed3-cfbbea0ad97c,"CKN BONE","Uncategorized",kg,0.00,false,2026-04-17
+ca87da94-bdb0-41b1-8abf-bee26dd8a3f0,"COC OIL","Uncategorized",kg,0.00,false,2026-04-17
+1bd1859b-d983-4b74-9725-babc2bfa1635,"CASHEW THOOL","Uncategorized",kg,0.00,false,2026-04-17
+3e3557db-46b4-4595-937c-ad1f04269d78,"COCONUT FULL","Uncategorized",kg,0.00,false,2026-04-17
+b9525de5-73e6-43f7-a020-024d63e3b9b5,"C","Uncategorized",kg,0.00,false,2026-04-17
+e80095c6-79aa-4ed0-b686-c8d2c3eb8911,"COST FOR 25 KG NET WEIGHT","Uncategorized",kg,0.00,false,2026-04-17
+a602b804-752e-42fd-8fa8-704f34f323c7,"COST PER KG NET WEIGHT","Uncategorized",kg,0.00,false,2026-04-17
+6804f1db-f1e0-46b9-9387-bfc0cc0a06f0,"CHANGEZI MASALA","Uncategorized",kg,0.00,false,2026-04-17
+1cf9a66b-f0a6-4b5e-b901-a5ce99b2a02a,"CASHEW","Uncategorized",kg,0.00,false,2026-04-17
+b2e54be2-7709-459a-b265-959cbc521b5d,"SAUTEE ONION+TOM+ CASHEW THEN MAKE A PASTE","Uncategorized",kg,0.00,false,2026-04-17
+b46197fc-a9b8-456c-af87-65f32cc796dc,"PER GM","Uncategorized",kg,0.00,false,2026-04-17
+70240330-5c53-4c96-84a3-911cbf83d5b3,"PER KG CHANGEZI GRAVY","Uncategorized",kg,0.00,false,2026-04-17
+2edba895-86c1-46a3-8c44-6347930e0cb8,"PER KG SOYA CHANGEZI GRAVY (100 GMS OF SOYA)","Uncategorized",kg,0.00,false,2026-04-17
+dcf83f48-88d1-4b9c-ba66-1c22a0f8e585,"INGREDIENT","Uncategorized",kg,0.00,false,2026-04-17
+ee453362-c06b-4060-809d-f4b2bbbb40e0,"MUTTON VARUVAL","Uncategorized",kg,0.00,false,2026-04-17
+7c31dea5-5c6c-45f5-980c-fb1cf03e7986,"WATER","Uncategorized",kg,0.00,false,2026-04-17
+e03d62fe-3eca-4974-9f17-b77b248f5631,"MUTTON VARUVAL MASALA","Uncategorized",kg,0.00,false,2026-04-17
+63efe2db-a204-4e8e-9c3a-41abb5033b4f,"FC","Uncategorized",kg,0.00,false,2026-04-17
+e4560bff-208a-4cfd-b60d-680213d76c28,"RETAIL COST","Uncategorized",kg,0.00,false,2026-04-17
+fe57e136-3f75-4044-91b1-669e8797431d,"AFTER DISCOUNT","Uncategorized",kg,0.00,false,2026-04-17
+ce8c58ac-127c-4327-a5ef-07878160837e,"AFTER DELIVERY","Uncategorized",kg,0.00,false,2026-04-17
+341971e2-c2a5-428f-bcae-0618ad87e397,"NET MARGIN ON DELIVERY","Uncategorized",kg,0.00,false,2026-04-17
+cc20e899-314e-46eb-934f-2c6e2ac68257,"NET MARGIN ON TAKEAWAY","Uncategorized",kg,0.00,false,2026-04-17
+adc438ad-2e36-4043-9507-e962e5cc246d,"FC % ON MRP","Uncategorized",kg,0.00,false,2026-04-17
+a83cc0b7-625a-4c54-ac73-629a88914eaa,"FC % ON DELIVERY","Uncategorized",kg,0.00,false,2026-04-17
+46f0584f-0568-449d-84f2-c871dabc6755,"FC % ON TAKEAWAY","Uncategorized",kg,0.00,false,2026-04-17
