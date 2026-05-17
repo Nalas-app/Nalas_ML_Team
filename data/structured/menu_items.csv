@@ -1,34 +1,35 @@
 item_id,item_name,category,base_unit,source
-72ee865e-fdc2-43a2-a0ba-736236730536,"Lunch Sambar","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-624a429c-638d-4ad7-92fa-0ff26505d5cf,"Rasam","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-e3362c41-68f4-42fc-8f8f-742519bf85da,"Pasi Paruppu","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-d57d7180-3e78-47ea-8786-5bade45a97d9,"PULI KUZHAMBU","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-00fd5d67-f8cb-469d-9f4f-3f567d132939,"MOOR KUZHABU","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-16515621-f112-47f3-b14f-7cf3f4986c64,"CUTLET","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-347f507c-7d02-4a97-8bd4-106033ad8973,"PORIYAL","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-474f9106-11d8-47a6-a0e0-413430099ffa,"KOOTU","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-9e36d9c7-8428-4bfe-b33b-6f558b35fe09,"KARA CURRY","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-26552b83-d4a4-4a71-b500-2ec7755af3ad,"PARUPPU VADAI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-2aed7c7d-dd3d-4040-b035-bf186388fa30,"PAYASAM","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-523892aa-4e1c-4659-ae35-dd96d24eec8a,"TIFFEN SAMBAR","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-66b86e5b-ee37-4fda-80e1-c7e666b956f0,"UPMA","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-b0119c8c-049c-4ec4-a0d9-2604f589c07d,"PONGAL","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-8060fa29-aa08-4e6a-88af-da2c68c74e4a,"RAVA KICHADI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-8a64851d-a7ef-43d2-ac0c-888414fcfbe9,"POORI MASALA","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-34df1c8a-e698-4cc6-9aed-bbddda186b25,"ULLUNDHU VADAI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-90f7c9a8-3484-4593-a9ec-257dade3f68e,"CURD RICE","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-44516b0a-0024-453f-8b74-1336c2a0670d,"VEG BIRYANI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-e4c79f3d-48f8-448f-86ce-8689cfdff275,"CHI R MUTTON BIRYANI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-0628f9eb-d907-49e0-a29b-8a9ee241836a,"GHEE RICE","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-d2293a0a-7c01-4b19-b76b-8b2449ce79e6,"KADALA CURRY","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-b8063b00-b687-4c0a-9bc1-91e1d729b833,"CHI OR MUT KULAMBHU","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-27cefdd1-7e26-4719-a1c4-3d8ffc0a54c2,"PANNER BUTTER MASALA","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-03d98bcc-a73d-4459-bc78-27316d80847e,"KARA CHATNI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-39742a66-d063-4dda-9bbb-c68386fb381e,"TOMATO CHATNI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-b49e4293-5fc5-490b-b879-684f107f2559,"COCONUT CHATNI","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-b0ed2101-a0f0-4316-ad01-52630e00b62f,"COFFEE TEA SUKKU PAAL","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-a847823b-7c20-446a-9986-a8d85f506cfc,"KCF","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-67d13cfa-b1d3-49c6-ae54-05c51c3b7554,"C Curry","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-f561b9e6-3b68-4d3f-abc9-d62d7353cffd,"Changezhi","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-cc471539-ae1d-4b94-b3a4-bad6fced487c,"M Varuval","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
-26dcbef6-f403-4768-a1b1-27bd454a04b3,"Sambar","6e468802-bf4a-417b-b0f6-729e7487d95e",1 portion,live_db
+5b6ddb02-8b9d-4913-a779-f8a229291255,"Lunch Sambar","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+d5d663d8-db2d-4d85-89f0-66b36f59e169,"Rasam","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+00766e7e-1ffa-4abf-b22f-a3668d8cfd1d,"Pasi Paruppu","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+69391f37-1d82-4455-8565-4c91a71e324e,"PULI KUZHAMBU","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+89890994-65ae-42a3-88a9-a0e539cfd2bb,"MOOR KUZHABU","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+385dacd9-2cf2-4cef-a29e-2bc30a27fe57,"CUTLET","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+7732cf88-ce24-46b5-9a33-542b7b987b24,"PORIYAL","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+3dbba8e2-879c-49e9-b4e6-4d10f4db5ad1,"KOOTU","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+b2f042eb-534e-44d0-be08-3d2da300ecf0,"KARA CURRY","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+5989571c-d338-4b93-a175-89a490d19c5b,"PARUPPU VADAI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+98b6c8cd-b881-4c58-938a-8bd9a3d8c83e,"PAYASAM","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+6c1d0e7f-c20c-48b9-a9b9-834c2ce07093,"TIFFEN SAMBAR","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+4d5c8e26-a5a4-4322-9f3c-67d4c95cc16a,"UPMA","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+27d952e0-5361-44d8-abf1-1953c89c7c32,"PONGAL","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+47817fa5-ed2e-4f21-bfde-44f914cef235,"RAVA KICHADI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+35b7efae-204a-4234-b8b0-a20daa5eba5a,"POORI MASALA","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+38593ec1-3990-4b6a-a581-e0349c018fc5,"ULLUNDHU VADAI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+7e59f95e-2fb1-499d-b5de-48785f316539,"CURD RICE","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+206cd4bc-08be-4c6d-bde6-4640abddba96,"VEG BIRYANI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+a64a6cc5-4921-4f86-a44e-c9500bf96d33,"CHI R MUTTON BIRYANI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+51deeb84-18de-41fc-b046-0263c12caabe,"GHEE RICE","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+088bffc3-48ab-4480-877f-61c1972c5ea3,"KADALA CURRY","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+3891fc13-6503-43eb-b730-85a3b85f3485,"CHI OR MUT KULAMBHU","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+91034a1c-d877-4f1a-afbe-a03c39a5fc33,"PANNER BUTTER MASALA","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+853a3cfd-3bfc-4c6e-848e-713a5371fb4d,"KARA CHATNI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+ca9168b6-473e-4d92-a0a4-da7efda2f76a,"TOMATO CHATNI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+5dac44b6-a8ae-4630-8caf-99515b3f55a5,"COCONUT CHATNI","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+620e20ae-caf4-4d94-8125-a8bc80f54519,"COFFEE TEA SUKKU PAAL","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+fda0cd87-cec1-4b61-8260-b1f3740b406f,"KCF","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+9ead90fa-71f4-42b8-a7ad-b13560c001ab,"C Curry","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+c3b43701-9d57-48bd-94eb-5604f53eb707,"Changezhi","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+4bd079b3-9aec-4a0e-89bf-3024b23afbf4,"M Varuval","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+91b77c2f-8fae-4eab-9ebc-6e1bda31aa86,"Sambar","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
+ce0004ee-5c85-43fc-8ba3-9c9b584b82fc,"Chicken Biriyani","0c75c9ba-5ed5-4eb2-89a5-205c71713a56",1 portion,live_db
